@@ -1,0 +1,32 @@
+# Personal Finance Manager
+
+A simple Python program to track income and expenses.
+It shows your balance and draws a chart of your spending.
+
+## Features
+
+- Add expense
+- Add income
+- View all entries
+- Show balance (income, spent, money left)
+- Show a pie chart of spending by category
+- Input checks for wrong values
+
+## Tools used
+
+- Python
+- csv module
+- matplotlib
+
+## How to run
+
+1. Install Python.
+2. Install matplotlib:
+   pip install matplotlib
+3. Run the program:
+   python main.py
+
+## Author
+
+Namrata Gogade
+Made for the Navodita Infotech internship (Python domain).
