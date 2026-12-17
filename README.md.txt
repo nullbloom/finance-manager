@@ -26,6 +26,12 @@ It shows your balance and draws a chart of your spending.
 3. Run the program:
    python main.py
 
+## Screenshots
+
+![Menu](menu.png)
+![Balance](balance.png)
+![Chart](chart.png)
+
 ## Author
 
 Namrata Gogade
