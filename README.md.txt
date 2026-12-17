@@ -5,6 +5,8 @@ It shows your balance and draws a chart of your spending.
 
 ## Features
 
+- Register and login for many users
+- Each user sees only their own data
 - Add expense
 - Add income
 - View all entries
@@ -15,7 +17,7 @@ It shows your balance and draws a chart of your spending.
 ## Tools used
 
 - Python
-- csv module
+- csv, hashlib, os modules
 - matplotlib
 
 ## How to run
